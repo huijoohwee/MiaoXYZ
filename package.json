@@ -15,7 +15,7 @@
     "release:common": "agentic-os release-common"
   },
   "devDependencies": {
-    "wrangler": "4.158.0",
-    "agentic-os": "https://codeload.github.com/huijoohwee/agentic-os/tar.gz/175c1e820705326c0f73c3cb0ad4c10695c45650"
+    "agentic-os": "https://codeload.github.com/huijoohwee/agentic-os/tar.gz/cb92ca2dab36d94cc45c305dddf1aba49141db1d",
+    "wrangler": "4.158.0"
   }
 }
