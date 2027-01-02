@@ -12,10 +12,12 @@
     "land": "agentic-os land",
     "status": "agentic-os status",
     "doctor": "agentic-os doctor",
-    "release:common": "agentic-os release-common"
+    "release:common": "agentic-os release-common",
+    "successor": "agentic-os successor",
+    "sync:canonical": "agentic-os canonical-sync"
   },
   "devDependencies": {
-    "wrangler": "4.158.0",
-    "agentic-os": "https://codeload.github.com/huijoohwee/agentic-os/tar.gz/b2966d88f57abfec7f4f1c0211c9740526a98c67"
+    "agentic-os": "https://codeload.github.com/huijoohwee/agentic-os/tar.gz/cb92ca2dab36d94cc45c305dddf1aba49141db1d",
+    "wrangler": "4.158.0"
   }
 }
